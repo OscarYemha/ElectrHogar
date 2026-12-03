@@ -17,26 +17,22 @@ async function seed() {
 
     const category1 = await Category.create({
       name: "Televisores",
-      imgUrl:
-        "https://cdn1.coppel.com/images/catalog/pm/2989433-1.jpg",
+      imgUrl: "/img/categories/televisores.webp",
     });
 
     const category2 = await Category.create({
       name: "Heladeras",
-      imgUrl:
-        "https://www.sumaelectrohogar.com.ar/752-thickbox_default/heladera-patrick-hpk-135-bl-01.jpg",
+      imgUrl: "/img/categories/heladeras.webp",
     });
 
     const category3 = await Category.create({
       name: "Lavarropas",
-      imgUrl:
-        "https://www.carrefour.com.ar/media/catalog/product/7/7/7797075017158_05.jpg",
+      imgUrl: "/img/categories/lavarropas.webp",
     });
 
     const category4 = await Category.create({
       name: "Notebooks",
-      imgUrl:
-        "https://s3-sa-east-1.amazonaws.com/saasargentina/nX5CbDcKZ8sZtwsUeFJq/imagen",
+      imgUrl: "/img/categories/notebooks.webp",
     });
 
     console.log("Cargando productos...");
@@ -48,8 +44,7 @@ async function seed() {
     const televisor1 = await Product.create({
       name: "Televisor Smart Full HD Samsung 43",
       price: 39999.0,
-      imgUrl:
-        "https://images.samsung.com/is/image/samsung/ar-fhdtv-j5290-un43j5290agxzb-frontblack-thumb-134308813",
+      imgUrl: "/img/products/tv-samsung-43.webp",
       stock: 10,
       description: `El smart TV Samsung 43" serie J5290 cuenta con una pantalla de visualización widescreen (16:9) con resolución Full HD (1920 x 1080 píxeles) que brinda una gran calidad de imagen y contraste. A diferencia de otras TV convencionales, su tecnología Wide Colour Enhancer mejora la calidad de las imágenes mediante un algoritmo avanzado devolviendo colores más reales.
 Mediante sus entradas HDMI podés vincular reproductores de audio y video; consolas de juegos y notebooks. Su gran capacidad de transmisión de datos permite disfrutar de imágenes en alta definición y un sonido de gran fidelidad.
@@ -61,8 +56,7 @@ Gracias a su sintonizador digital incorporado, vas a poder acceder a esta plataf
     const televisor2 = await Product.create({
       name: "Televisor Smart Full HD Phillips 43",
       price: 39999.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_771965-MLA31522492188_072019-O.webp",
+      imgUrl: "/img/products/tv-philips-43.webp",
       stock: 10,
       description: `El compromiso de Philips es brindar nuevas e innovadoras tecnologías a sus usuarios. Es por esa razón que se centra en los detalles para poder ofrecer productos que marcan la diferencia y crean una experiencia visual más increíble y auténtica.
 Con el Smart TV 43PFG5813 vas a acceder a las aplicaciones en las que se encuentran tus contenidos favoritos. Además, podés navegar por Internet, interactuar en redes sociales y divertirte con videojuegos.
@@ -75,8 +69,7 @@ Vas a sentir que proviene desde todas las direcciones posibles, lo cual enriquec
     const televisor3 = await Product.create({
       name: "Televisor Smart HD Noblex 32",
       price: 25699.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_717601-MLA32070794378_092019-O.webp",
+      imgUrl: "/img/products/tv-noblex-32.webp",
       stock: 10,
       description: `Noblex lleva más de 70 años creando bienestar en los hogares argentinos, lo que la convierte en una de las marcas con mayor historia y trayectoria del país. Ofrece una amplia gama de productos comprometidos con la calidad y la innovación tecnológica.
 Con el Smart TV DJ32X5000 vas a acceder a las aplicaciones en las que se encuentran tus contenidos favoritos. Además, podés navegar por Internet, interactuar en redes sociales y divertirte con videojuegos.
@@ -89,8 +82,7 @@ Vas a sentir que proviene desde todas las direcciones posibles, lo cual enriquec
     const televisor4 = await Product.create({
       name: "Televisor Smart 4K TCL 50",
       price: 48999.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_862772-MLA40527019658_012020-O.webp",
+      imgUrl: "/img/products/tv-tcl-50.webp",
       stock: 10,
       description: `TCL es una de las empresas líderes en la industria global de televisores, dedicada a la investigación y desarrollo de productos electrónicos. Orientada a la satisfacción de sus clientes, se distingue por proveer una excelente experiencia a quienes adquieran y usen sus diferentes líneas de electrodomésticos.
 Con el Smart TV L50P8M vas a acceder a las aplicaciones en las que se encuentran tus contenidos favoritos. Además, podés navegar por Internet, interactuar en redes sociales y divertirte con videojuegos.
@@ -107,8 +99,7 @@ Vas a sentir que proviene desde todas las direcciones posibles, lo cual enriquec
     const heladera1 = await Product.create({
       name: "Heladera Patrick HPK135 blanca con freezer 264L",
       price: 37200.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_965028-MLA32542008594_102019-O.webp",
+      imgUrl: "/img/products/heladera-patrick-hpk135.webp",
       stock: 10,
       description: `Con más de 70 años en el mercado, Patrick es una marca especializada en productos de línea blanca. Sus heladeras están diseñadas para brindar una solución para cada hogar, ¡contá con Patrick!
 Comodidad para tu casa
@@ -124,8 +115,7 @@ La disposición de 3 estantes te va a proporcionar un gran ahorro de espacio y f
     const heladera2 = await Product.create({
       name: "Heladera Gafa HGF357AF blanca con freezer 282L",
       price: 41499.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_852497-MLA32566609369_102019-O.webp",
+      imgUrl: "/img/products/heladera-gafa-hgf357af.webp",
       stock: 10,
       description: `Disfrutá de tus alimentos frescos y almacenalos de manera práctica y cómoda en tu heladera Gafa, la protagonista de tu cocina.
 Comodidad para tu casa
@@ -141,8 +131,7 @@ La disposición de 2 estantes te va a proporcionar un gran ahorro de espacio y f
     const heladera3 = await Product.create({
       name: "Heladera Patrick HOK141M10 con freezer 355L",
       price: 49599.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_684212-MLA40493211450_012020-O.webp",
+      imgUrl: "/img/products/heladera-whirlpool-wrm45a.webp",
       stock: 10,
       description: `Con más de 70 años en el mercado, Patrick es una marca especializada en productos de línea blanca. Sus heladeras están diseñadas para brindar una solución para cada hogar, ¡contá con Patrick!
 Comodidad para tu casa
@@ -158,8 +147,7 @@ La disposición de 3 estantes te va a proporcionar un gran ahorro de espacio y f
     const heladera4 = await Product.create({
       name: "Heladera no frost Whirpool WRM45A inox con freezer 375L",
       price: 80400.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_684212-MLA40493211450_012020-O.webp",
+      imgUrl: "/img/products/heladera-whirlpool-wrm45a.webp",
       stock: 10,
       description: `Con más de 100 años de experiencia en electrodomésticos, para Whirlpool cada detalle cuenta. Por eso, sus heladeras combinan almacenamiento y diseño. Pero no solo están pensadas para simplificar tu vida, también están desarrolladas para reducir al mínimo el impacto en el ambiente.
 Comodidad para tu casa
@@ -179,8 +167,7 @@ La disposición de 3 estantes te va a proporcionar un gran ahorro de espacio y f
     const lavarropas1 = await Product.create({
       name: "Lavarropas automático Drean Next 6.06 ECO blanco 6kg",
       price: 32500.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_652305-MLA43406873008_092020-O.webp",
+      imgUrl: "/img/products/lavarropas-drean-next-606.webp",
       stock: 10,
       description: `Desde su lanzamiento al mercado en la década del 40, Drean permanece en la memoria de los argentinos como una marca de electrodomésticos confiables, modernos y accesibles. Toda su gama de productos confirma su compromiso de brindarte más tiempo libre y de contribuir a lograr un planeta más limpio.
 Tecnología para tu hogar
@@ -192,8 +179,7 @@ El filtro atrapa pelusas mejora la eficacia del lavado, ayudando a mantener la c
     const lavarropas2 = await Product.create({
       name: "Lavarropas automático Samsung WW70J4463G inverter plata 7kg",
       price: 53900.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_928693-MLA32507748170_102019-O.webp",
+      imgUrl: "/img/products/lavarropas-samsung-ww70j4463g.webp",
       stock: 10,
       description: `Samsung apuesta por la innovación y el diseño de vanguardia en los productos de su línea blanca. Ofrece soluciones para el lavado que priorizan la eficiencia de cada uno de sus programas y con ello, el cuidado de tus prendas más delicadas.
 Tecnología para tu hogar
@@ -205,8 +191,7 @@ El filtro atrapa pelusas mejora la eficacia del lavado, ayudando a mantener la c
     const lavarropas3 = await Product.create({
       name: "Lavasecarropas automático Candy Alisè GVSW286 blanco 8kg",
       price: 59399.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_843250-MLA41782479284_052020-O.webp",
+      imgUrl: "/img/products/lavasecarropas-candy-gvsw286.webp",
       stock: 10,
       description: `Gracias a su diseño innovador, este lavasecarropas Candy te ofrece gran comodidad y un uso eficaz. Su doble función permite que ahorres tiempo y espacio.
 Tecnología para tu hogar
@@ -218,8 +203,7 @@ Mantené tu ropa como nueva. Gracias al regulador de velocidad de centrifugado o
     const lavarropas4 = await Product.create({
       name: "Lavarropas semiautomático Drean Family 096 A blanco 5.5kg",
       price: 17499.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_683780-MLA43406417959_092020-O.webp",
+      imgUrl: "/img/products/lavarropas-drean-family-096.webp",
       stock: 10,
       description: `Desde su lanzamiento al mercado en la década del 40, Drean permanece en la memoria de los argentinos como una marca de electrodomésticos confiables, modernos y accesibles. Toda su gama de productos confirma su compromiso de brindarte más tiempo libre y de contribuir a lograr un planeta más limpio.
 Mejor calidad de lavado
@@ -233,8 +217,7 @@ El filtro atrapa pelusas mejora la eficacia del lavado, ayudando a mantener la c
     const notebook1 = await Product.create({
       name: "Notebook Lenovo V130 Intel N4000 4gb 1tb 15.6 Pulgadas",
       price: 48999.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_961352-MLA42764591253_072020-O.webp",
+      imgUrl: "/img/products/notebook-lenovo-v130.webp",
       stock: 10,
       description: `NOTEBOOK LENOVO V130 N4000/4GB/1TB/DOS/DVDRW/15.6" (81HL004FAK)
 
@@ -257,8 +240,7 @@ DVDRW Si`,
     const notebook2 = await Product.create({
       name: "Notebook Dell Intel I3 1005g1 4gb 1tb 15.6 Vostro 3591",
       price: 74999.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_891515-MLA43116996371_082020-O.webp",
+      imgUrl: "/img/products/notebook-dell-vostro-3591.webp",
       stock: 10,
       description: `NOTEBOOK DELL VOSTRO 3591 I3 1005G1/4GB/1TB/15.6"/FREEDOS
 Teclado inglés
@@ -279,8 +261,7 @@ Sistema operativo: No incluido`,
     const notebook3 = await Product.create({
       name: "Notebook Gadnic Glow Cloudbook Intel 4gb Windows 10 + Funda",
       price: 36999.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_986470-MLA43608468422_092020-O.webp",
+      imgUrl: "/img/products/placeholder.svg",
       stock: 10,
       description: `Notebook Gadnic 14,1” 4GB 64GB SSD Windows 10
 
@@ -341,8 +322,7 @@ SE ENTREGA CON:
     const notebook4 = await Product.create({
       name: "Notebook Acer Intel Core I5 10ma 8gb 256gb Ssd 15,6 Win10",
       price: 125999.0,
-      imgUrl:
-        "https://http2.mlstatic.com/D_NQ_NP_821866-MLA43817606682_102020-O.webp",
+      imgUrl: "/img/products/notebook-acer-aspire-3.webp",
       stock: 10,
       description: `Notebook Acer Aspire 3 Intel Core i5 8gb 256gb Ssd 15,6 Win10
 
