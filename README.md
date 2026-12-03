@@ -6,6 +6,12 @@ Permite explorar y buscar productos, filtrarlos por categoría, gestionar un car
 
 El proyecto fue desarrollado de manera individual como proyecto integrador del Coding Bootcamp de Plataforma5 y posteriormente ampliado y refactorizado.
 
+## Demo
+
+![Recorrido por ElectrHogar: catálogo, búsqueda, categorías, carrito, checkout simulado y panel de administración](docs/demo/electrhogar-demo.gif)
+
+Recorrido completo: catálogo, búsqueda, filtro por categoría, detalle de producto, carrito, checkout simulado y panel de administración. El GIF está acelerado 1,5×; [ver el video en velocidad normal](docs/demo/electrhogar-demo.mp4).
+
 ## Capturas
 
 | Catálogo | Categorías |
