@@ -6,6 +6,29 @@ Permite explorar y buscar productos, filtrarlos por categoría, gestionar un car
 
 El proyecto fue desarrollado de manera individual como proyecto integrador del Coding Bootcamp de Plataforma5 y posteriormente ampliado y refactorizado.
 
+## Capturas
+
+| Catálogo | Categorías |
+|---|---|
+| ![Catálogo de productos](docs/screenshots/inicio.png) | ![Categorías](docs/screenshots/categorias.png) |
+
+| Detalle de producto | Carrito |
+|---|---|
+| ![Detalle de producto](docs/screenshots/detalle-producto.png) | ![Carrito de compras](docs/screenshots/carrito.png) |
+
+| Checkout simulado | Panel de administración |
+|---|---|
+| ![Checkout simulado](docs/screenshots/checkout.png) | ![Administración de productos](docs/screenshots/admin-productos.png) |
+
+<details>
+<summary>Más capturas</summary>
+
+| Inicio de sesión | Administración de usuarios |
+|---|---|
+| ![Inicio de sesión](docs/screenshots/login.png) | ![Administración de usuarios](docs/screenshots/admin-usuarios.png) |
+
+</details>
+
 ## Funcionalidades
 
 ### Usuario
